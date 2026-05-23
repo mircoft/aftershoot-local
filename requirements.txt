@@ -1,0 +1,7 @@
+numpy>=1.24,<3
+opencv-python>=4.8,<5
+Pillow>=10.0,<12
+tqdm>=4.66,<5
+# Expression scoring (TensorFlow; GPU via tensorflow[and-cuda] on supported setups)
+fer>=22.5,<26
+tensorflow>=2.15,<3
